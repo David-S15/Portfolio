@@ -21,16 +21,6 @@ assets/
   fonts/              Archivo font files (self-hosted, no Google request)
 ```
 
----
-
-## Still to add (optional)
-
-- [ ] Unofficial transcript PDF in `assets/docs/`, then un-comment its line in the Documents list
-- [ ] Photo at `assets/img/david.jpg`, then un-comment the `<img class="portrait">` line in Profile
-- [ ] Certificate verification links (see the comment above the Certifications table)
-- [ ] A general résumé without the job-specific objective, saved over `assets/docs/David-Samali-Resume.pdf`
-
-If you ever need a visible placeholder while editing, wrap text in `<mark class="todo">...</mark>`: it shows with a yellow dashed highlight and the browser console counts them.
 
 ---
 
